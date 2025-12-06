@@ -1,0 +1,26 @@
+### Create a user
+POST http://localhost:3000/user
+Content-Type: application/json
+
+{
+  "name": "Alice",
+  "email": "alice@prisma.io"
+}
+
+### Create a post
+POST http://localhost:3000/post
+Content-Type: application/json
+
+{
+  "title": "Hello World",
+  "authorEmail": "alice@prisma.io"
+}
+
+### Get published posts
+GET http://localhost:3000/feed
+
+### Publish a post
+PUT http://localhost:3000/publish/1
+
+### Search posts
+GET http://localhost:3000/filtered-posts/hello
